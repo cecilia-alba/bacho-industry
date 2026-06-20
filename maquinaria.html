@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Maquinaria Industrial | Fábricas Industriales</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+</head>
+<body class="pagina-interna pagina-maquinaria">
+ <header class="encabezado" role="banner">
+ 	<div class="contenedor">
+ 		<a href="index.html" class="logo">
+ 			<img src="imagen/titulo.jpg" alt="logotipo del proyecto">
+ 		</a>
+ 		<nav role ="navigation">
+ 			<ul>
+ 				<li><a href="index.html">Inicio</a></li>
+                <li><a href="robotica-industrial.html">Robótica industrial</a></li>
+                <li><a href="seguridad-laboral.html">Seguridad laboral</a></li>
+                <li><a href="energia-industrial.html">Energía industrial</a></li>
+ 			</ul>
+ 		</nav>
+ 	</div>
+ </header>
+
+ 	<div class="bloque-contenido">
+ 		<div class="contenedor">
+ 			<main class="articulos" role="main">
+ 				<h2>Maquinaria Industrial: Tipos y Funcionamiento</h2>
+
+                <!-- 🆕 ESTRUCTURA DIFERENTE: BLOQUE DE INTRODUCCIÓN CON FONDO DE COLOR -->
+                <div class="bloque-intro color-primario">
+                    <h1>¿Qué es la maquinaria industrial?</h1>
+                    <p>Son el conjunto de equipos, mecanismos y herramientas diseñados para realizar trabajos de forma automática o semiautomática, transformando materia prima o facilitando procesos de producción. Son el corazón físico de cualquier fábrica, responsables de la fuerza, el movimiento y la precisión necesaria para fabricar productos a escala.</p>
+                    <p>Desde pequeñas prensas hasta gigantescas líneas de ensamblaje, la maquinaria se clasifica según su función, potencia y el tipo de movimiento que genera.</p>
+                </div>
+
+                <!-- 🆕 ESTRUCTURA DIFERENTE: SECCIONES ALTERNAS -->
+                <article class="seccion-alterna">
+                    <img src="imagen/causa.png" alt="Maquinaria de transformación" width="160">
+                    <div class="contenido-alterno">
+                        <h2>Según su función principal</h2>
+                        <ul class="lista-caracteristicas">
+                            <li><strong>⚙️ Máquinas de Transformación:</strong> Cambian la forma, tamaño o estado del material. Ejemplos: tornos, fresadoras, prensas, inyectoras, molinos.</li>
+                            <li><strong>🚚 Máquinas de Transporte:</strong> Mueven materiales o productos dentro de la planta. Ejemplos: cintas transportadoras, elevadores, transportadores de rodillos, grúas.</li>
+                            <li><strong>🔌 Máquinas Generadoras:</strong> Proveen energía o fluido para el resto del sistema. Ejemplos: compresores, calderas, generadores eléctricos, bombas hidráulicas.</li>
+                            <li><strong>📏 Máquinas de Medición y Control:</strong> Verifican la calidad y medidas. Ejemplos: balanzas industriales, máquinas de inspección óptica, medidores de precisión.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="seccion-alterna invertida">
+                    <img src="imagen/problema.jpg" alt="Sistemas de potencia" width="160">
+                    <div class="contenido-alterno">
+                        <h2>Sistemas de accionamiento</h2>
+                        <p>Para funcionar, la maquinaria utiliza diferentes tipos de energía convertida en movimiento:</p>
+                        <div class="grid-sistemas">
+                            <div class="sistema-item">
+                                <h3>🔧 Mecánico</h3>
+                                <p>Engranajes, poleas, correas y ejes. Transmiten fuerza directamente, resistentes y sencillos.</p>
+                            </div>
+                            <div class="sistema-item">
+                                <h3>💧 Hidráulico</h3>
+                                <p>Usa aceite a presión. Ofrece mucha fuerza en espacios pequeños, ideal para levantar o prensar.</p>
+                            </div>
+                            <div class="sistema-item">
+                                <h3>💨 Neumático</h3>
+                                <p>Usa aire comprimido. Rápido, limpio y económico, usado en movimientos cortos y repetitivos.</p>
+                            </div>
+                            <div class="sistema-item">
+                                <h3>⚡ Eléctrico</h3>
+                                <p>Motores eléctricos de corriente alterna o continua. El más común, limpio y fácil de controlar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 🆕 ESTRUCTURA DIFERENTE: TABLA DE CLASIFICACIÓN -->
+                <div class="bloque-tabla">
+                    <h2>Clasificación por tamaño y uso</h2>
+                    <div class="tabla-maquinaria">
+                        <div class="fila tabla-header">
+                            <div>Categoría</div>
+                            <div>Características</div>
+                            <div>Uso común</div>
+                        </div>
+                        <div class="fila">
+                            <div>Ligera</div>
+                            <div>Pequeña, portátil, baja potencia</div>
+                            <div>Talleres, mantenimiento, ensamblaje fino</div>
+                        </div>
+                        <div class="fila">
+                            <div>Semipesada</div>
+                            <div>Equipos fijos, potencia media</div>
+                            <div>Fabricación general, procesos estándar</div>
+                        </div>
+                        <div class="fila">
+                            <div>Pesada</div>
+                            <div>Grandes dimensiones, alta potencia</div>
+                            <div>Siderurgia, minería, construcción naval</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 📊 GRÁFICOS -->
+                <article class="graficos-circulo">
+                    <h2>Distribución de maquinaria en planta</h2>
+                    <div class="contenedor-circulos">
+                        <div class="circulo-item">
+                            <canvas id="maq1"></canvas>
+                            <p>Transformación<br><strong>50%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="maq2"></canvas>
+                            <p>Movimiento<br><strong>25%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="maq3"></canvas>
+                            <p>Generación<br><strong>15%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="maq4"></canvas>
+                            <p>Control<br><strong>10%</strong></p>
+                        </div>
+                    </div>
+                </article>
+ 			</main>
+
+            <aside class="complementario" role="complementary">
+                <h2>Componentes Principales</h2>
+                <ul>
+                    <li>⚙️ <strong>Estructura:</strong> Bastidor y soportes.</li>
+                    <li>🔋 <strong>Motor:</strong> Fuente de energía.</li>
+                    <li>🔗 <strong>Mecanismo:</strong> Transmisión de movimiento.</li>
+                    <li>🎛️ <strong>Sistema de Control:</strong> Regula la operación.</li>
+                    <li>🛡️ <strong>Elementos de Seguridad:</strong> Protecciones y frenos.</li>
+                </ul>
+
+                <h2>Mantenimiento</h2>
+                <p>Es vital para alargar la vida útil y evitar paradas. Se divide en:</p>
+                <ul>
+                    <li><strong>Correctivo:</strong> Se arregla cuando se rompe.</li>
+                    <li><strong>Preventivo:</strong> Revisiones programadas.</li>
+                    <li><strong>Predictivo:</strong> Se vigila estado y desgaste.</li>
+                </ul>
+
+                <div class="dato-destacado">
+                    <h3>Dato Clave</h3>
+                    <p>Una maquinaria bien mantenida puede durar más de <strong>20 años</strong> en operación continua.</p>
+                </div>
+            </aside>
+     </div>
+ 	</div> 
+
+    <section class="conclusion" id="conclusion">
+     <h2>Conclusión</h2>
+        <p>La maquinaria industrial representa la fuerza bruta y la capacidad de transformación de la industria. Entender sus tipos, sistemas de potencia y necesidades de mantenimiento es fundamental para la operación eficiente de cualquier fábrica. Sin estas herramientas, la producción masiva y estandarizada que conocemos hoy sería imposible. Son la base física sobre la que se construye el progreso industrial.</p>
+    </section>
+
+<section class="suscripcion">
+    <div class="contenedor">
+        <h2>Mantente Informado</h2>
+        <form action="#">
+            <input type="text" name="nombre" placeholder="Ingresa tu nombre..." required>
+            <input type="email" name="email" placeholder="Ingresa tu correo..." required>
+            <input type="submit" name="valor" value="Registrate">
+        </form>
+    </div>
+</section>
+
+<footer class="piedepagina" role="contentinfo">
+    <div class="contenedor">
+        <small>© 2026 Proyecto Educativo: Fábricas Industriales | Maquinaria</small>
+        <nav>
+            <ul>
+                <li><a href="#">Politicas del sitio</a></li>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Contactanos</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<script>
+const configMaquinaria = {
+  type: 'doughnut',
+  data: { datasets: [{ backgroundColor: ['#226622', '#888822', '#bb8822', '#557744'], borderWidth:0, borderRadius:5 }]},
+  options: { cutout:'65%', responsive:true, plugins:{legend:{display:false}}, animation:{duration:1800}}
+};
+new Chart(document.getElementById('maq1'), { ...configMaquinaria, data:{datasets:[{...configMaquinaria.data.datasets[0], data:[50,50]}]} });
+new Chart(document.getElementById('maq2'), { ...configMaquinaria, data:{datasets:[{...configMaquinaria.data.datasets[0], data:[25,75]}]} });
+new Chart(document.getElementById('maq3'), { ...configMaquinaria, data:{datasets:[{...configMaquinaria.data.datasets[0], data:[15,85]}]} });
+new Chart(document.getElementById('maq4'), { ...configMaquinaria, data:{datasets:[{...configMaquinaria.data.datasets[0], data:[10,90]}]} });
+</script>
+
+</body>
+</html>

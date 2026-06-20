@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Robótica Industrial | Fábricas Industriales</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+</head>
+<body class="pagina-interna pagina-robotica">
+ <header class="encabezado" role="banner">
+ 	<div class="contenedor">
+ 		<a href="index.html" class="logo">
+ 			<img src="imagen/titulo.jpg" alt="logotipo del proyecto">
+ 		</a>
+ 		<nav role ="navigation">
+ 			<ul>
+ 				<li><a href="index.html">Inicio</a></li>
+                <li><a href="maquinaria.html">Maquinaria</a></li>
+                <li><a href="seguridad-laboral.html">Seguridad laboral</a></li>
+                <li><a href="energia-industrial.html">Energía industrial</a></li>
+ 			</ul>
+ 		</nav>
+ 	</div>
+ </header>
+
+ 	<div class="bloque-contenido">
+ 		<div class="contenedor">
+ 			<main class="articulos" role="main">
+ 				<h2>Robótica Industrial: Automatización Inteligente</h2>
+
+                <!-- 🆕 ESTRUCTURA DIFERENTE: BLOQUE DE PRESENTACIÓN -->
+                <div class="bloque-presentacion">
+                    <img src="imagen/causas.png" alt="Brazo robótico en línea de producción" width="180" class="imagen-flotante">
+                    <div class="texto-presentacion">
+                        <h1>¿Qué es la robótica industrial?</h1>
+                        <p>Es la rama de la tecnología que aplica robots para realizar procesos de fabricación o ensamblaje. Son sistemas automáticos programables que pueden realizar tareas de forma continua, precisa y en entornos peligrosos para el ser humano. Hoy en día son el corazón de la industria moderna.</p>
+                        <p>Desde simples brazos mecánicos hasta sistemas autónomos con inteligencia artificial, los robots han evolucionado para trabajar junto a las personas, mejorando la productividad y la seguridad.</p>
+                    </div>
+                </div>
+
+                <!-- 🆕 ESTRUCTURA DIFERENTE: TARJETAS DE TIPOS -->
+                <h2 style="text-align:center; margin-top:40px;">Clasificación de Robots</h2>
+                <div class="contenedor-tarjetas">
+                    <div class="tarjeta">
+                        <h3>🔗 Robots Articulados</h3>
+                        <p>Son los más comunes. Tienen múltiples articulaciones y grados de libertad, lo que les permite moverse con gran flexibilidad. Ideales para soldadura, pintura y manipulación de piezas complejas.</p>
+                    </div>
+                    <div class="tarjeta">
+                        <h3>📐 Robots Cartesianos</h3>
+                        <p>Se mueven en línea recta sobre tres ejes ortogonales (X, Y, Z). Son muy precisos y se usan para tareas de pick-and-place, ensamblaje y almacenamiento automatizado.</p>
+                    </div>
+                    <div class="tarjeta">
+                        <h3>✨ Robots Colaborativos</h3>
+                        <p>Diseñados específicamente para trabajar junto a humanos sin barreras de seguridad. Tienen sensores que detectan contacto y detienen su movimiento si es necesario. Son la última innovación del sector.</p>
+                    </div>
+                </div>
+
+                <!-- 🆕 ESTRUCTURA DIFERENTE: SECCIÓN DE APLICACIONES -->
+                <article class="seccion-aplicaciones">
+                    <h1>Principales aplicaciones en la industria</h1>
+                    <div class="lista-aplicaciones">
+                        <div class="aplicacion-item">
+                            <span class="icono">🔥</span>
+                            <div>
+                                <h4>Soldadura</h4>
+                                <p>Realizan uniones de metales con una precisión y velocidad imposibles de igualar manualmente.</p>
+                            </div>
+                        </div>
+                        <div class="aplicacion-item">
+                            <span class="icono">🎨</span>
+                            <div>
+                                <h4>Pintura y recubrimientos</h4>
+                                <p>Aplican capas uniformes de pintura, reduciendo desperdicio y protegiendo a trabajadores de químicos tóxicos.</p>
+                            </div>
+                        </div>
+                        <div class="aplicacion-item">
+                            <span class="icono">📦</span>
+                            <div>
+                                <h4>Embalaje y paletizado</h4>
+                                <p>Manipulan y ordenan productos terminados para su transporte, trabajando las 24 horas del día sin fatiga.</p>
+                            </div>
+                        </div>
+                        <div class="aplicacion-item">
+                            <span class="icono">⚙️</span>
+                            <div>
+                                <h4>Maquinado y corte</h4>
+                                <p>Operan herramientas de corte y moldeo con tolerancias de micras, garantizando calidad total.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 📊 GRÁFICOS -->
+                <article class="graficos-circulo">
+                    <h1>Uso de robótica por sector</h1>
+                    <div class="contenedor-circulos">
+                        <div class="circulo-item">
+                            <canvas id="rob1"></canvas>
+                            <p>Automotriz<br><strong>42%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="rob2"></canvas>
+                            <p>Electrónica<br><strong>28%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="rob3"></canvas>
+                            <p>Alimentos<br><strong>15%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="rob4"></canvas>
+                            <p>Otros<br><strong>15%</strong></p>
+                        </div>
+                    </div>
+                </article>
+ 			</main>
+
+            <aside class="complementario" role="complementary">
+                <h2>Ventajas Clave</h2>
+                <ul>
+                    <li>🚀 Aumento masivo de la producción.</li>
+                    <li>✅ Calidad constante y sin errores.</li>
+                    <li>🛡️ Seguridad al eliminar tareas peligrosas.</li>
+                    <li>💰 Reducción de costos a largo plazo.</li>
+                    <li>📈 Mayor retorno de inversión.</li>
+                </ul>
+
+                <h2>Componentes básicos</h2>
+                <ul>
+                    <li><strong>Actuadores:</strong> Motores que generan movimiento.</li>
+                    <li><strong>Sensores:</strong> Ojos y oídos del robot (visión, tacto, fuerza).</li>
+                    <li><strong>Controlador:</strong> El cerebro, procesa la información.</li>
+                    <li><strong>Software:</strong> Programas y lógica de operación.</li>
+                </ul>
+
+                <div class="dato-destacado">
+                    <h3>Dato Mundial</h3>
+                    <p>Existen más de <strong>3 millones</strong> de robots industriales operando en el mundo actualmente.</p>
+                </div>
+            </aside>
+     </div>
+ 	</div> 
+
+    <section class="conclusion" id="conclusion">
+     <h2>Conclusión</h2>
+        <p>La robótica industrial ya no es el futuro, es el presente. Ha transformado la fábrica tradicional en un espacio tecnológico, seguro y altamente eficiente. Su integración permite producir más y mejor, siendo un factor determinante para la competitividad de cualquier empresa. Entender su funcionamiento y aplicaciones es clave para comprender la industria moderna.</p>
+    </section>
+
+<section class="suscripcion">
+    <div class="contenedor">
+        <h2>Mantente Informado</h2>
+        <form action="#">
+            <input type="text" name="nombre" placeholder="Ingresa tu nombre..." required>
+            <input type="email" name="email" placeholder="Ingresa tu correo..." required>
+            <input type="submit" name="valor" value="Registrate">
+        </form>
+    </div>
+</section>
+
+<footer class="piedepagina" role="contentinfo">
+    <div class="contenedor">
+        <small>© 2026 Proyecto Educativo: Fábricas Industriales | Robótica Industrial</small>
+        <nav>
+            <ul>
+                <li><a href="#">Politicas del sitio</a></li>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Contactanos</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<script>
+const configRobotica = {
+  type: 'doughnut',
+  data: { datasets: [{ backgroundColor: ['#0066cc', '#0099cc', '#33b5e5', '#85c1e9'], borderWidth:0, borderRadius:5 }]},
+  options: { cutout:'65%', responsive:true, plugins:{legend:{display:false}}, animation:{duration:1800}}
+};
+new Chart(document.getElementById('rob1'), { ...configRobotica, data:{datasets:[{...configRobotica.data.datasets[0], data:[42,58]}]} });
+new Chart(document.getElementById('rob2'), { ...configRobotica, data:{datasets:[{...configRobotica.data.datasets[0], data:[28,72]}]} });
+new Chart(document.getElementById('rob3'), { ...configRobotica, data:{datasets:[{...configRobotica.data.datasets[0], data:[15,85]}]} });
+new Chart(document.getElementById('rob4'), { ...configRobotica, data:{datasets:[{...configRobotica.data.datasets[0], data:[15,85]}]} });
+</script>
+
+</body>
+</html>

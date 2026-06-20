@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seguridad Industrial | Fábricas Industriales</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+</head>
+<body class="pagina-interna pagina-seguridad-general">
+ <header class="encabezado" role="banner">
+ 	<div class="contenedor">
+ 		<a href="index.html" class="logo">
+ 			<img src="imagen/titulo.jpg" alt="logotipo del proyecto">
+ 		</a>
+ 		<nav role ="navigation">
+ 			<ul>
+ 				<li><a href="index.html">Inicio</a></li>
+                <li><a href="produccion.html">Producción</a></li>
+                <li><a href="tecnologia.html">Tecnología</a></li>
+ 			</ul>
+ 		</nav>
+ 	</div>
+ </header>
+
+ 	<div class="bloque-contenido">
+ 		<div class="contenedor">
+ 			<main class="articulos" role="main">
+ 				<h2>Seguridad Industrial: Gestión y Prevención Integral</h2>
+
+                <!-- 🆕 ESTRUCTURA: BLOQUE DE ALERTA PRINCIPAL -->
+                <div class="bloque-peligro">
+                    <span class="icono-grande">⚠️</span>
+                    <div>
+                        <h1>¿Qué es la seguridad industrial?</h1>
+                        <p>Es el sistema integral de normas, técnicas y prácticas destinadas a prevenir accidentes, incidentes y daños a personas, instalaciones, equipos y medio ambiente. A diferencia de la seguridad laboral (que se enfoca en el trabajador), la seguridad industrial abarca todo el sistema: desde el diseño de la planta hasta la gestión de emergencias, pasando por el manejo de materiales peligrosos y la protección de la infraestructura.</p>
+                        <p>Su objetivo principal es lograr un entorno de trabajo donde el riesgo se identifique, evalúe y controle al máximo nivel posible.</p>
+                    </div>
+                </div>
+
+                <!-- 🆕 ESTRUCTURA: MATRIZ DE RIESGOS -->
+                <h2 style="text-align:center; margin-top:40px;">Identificación y Evaluación de Riesgos</h2>
+                <div class="matriz-riesgos">
+                    <div class="fila-matriz encabezado-matriz">
+                        <div>Área / Fuente</div>
+                        <div>Riesgo Potencial</div>
+                        <div>Nivel de Peligro</div>
+                        <div>Medida de Control</div>
+                    </div>
+                    <div class="fila-matriz riesgo-alto">
+                        <td>Zonas de Alta Tensión</td>
+                        <td>Descarga eléctrica, incendio, explosión</td>
+                        <td>🔴 ALTO</td>
+                        <td>Cerramientos, bloqueos, señalización especial</td>
+                    </div>
+                    <div class="fila-matriz riesgo-medio">
+                        <td>Maquinaria en Movimiento</td>
+                        <td>Atrapamiento, corte, golpe, proyección de partículas</td>
+                        <td>🟠 MEDIO</td>
+                        <td>Protecciones fijas, sensores, parada de emergencia</td>
+                    </div>
+                    <div class="fila-matriz riesgo-medio">
+                        <td>Almacenamiento Químico</td>
+                        <td>Corrosión, toxicidad, contaminación, fuego</td>
+                        <td>🟠 MEDIO</td>
+                        <td>Recipientes homologados, fichas técnicas, ventilación</td>
+                    </div>
+                    <div class="fila-matriz riesgo-bajo">
+                        <td>Áreas de Tránsito</td>
+                        <td>Caídas, tropiezos, colisiones con vehículos</td>
+                        <td>🟡 BAJO</td>
+                        <td>Orden, limpieza, marcas en suelo, iluminación</td>
+                    </div>
+                </div>
+
+                <!-- 🆕 ESTRUCTURA: JERARQUÍA DE CONTROL -->
+                <article class="seccion-jerarquia">
+                    <h1>Jerarquía de Control de Riesgos</h1>
+                    <p>Orden de prioridad para eliminar o reducir peligros, de más efectivo a menos efectivo:</p>
+                    <div class="escalera-control">
+                        <div class="nivel-control nivel-1">
+                            <div class="numero-nivel">1</div>
+                            <div class="texto-nivel">
+                                <h3>ELIMINACIÓN</h3>
+                                <p>Quitar el peligro por completo. Ej: sustituir un material tóxico por uno seguro.</p>
+                            </div>
+                        </div>
+                        <div class="nivel-control nivel-2">
+                            <div class="numero-nivel">2</div>
+                            <div class="texto-nivel">
+                                <h3>SUSTITUCIÓN</h3>
+                                <p>Cambiar el proceso o equipo por uno más seguro. Ej: usar maquinaria menos ruidosa.</p>
+                            </div>
+                        </div>
+                        <div class="nivel-control nivel-3">
+                            <div class="numero-nivel">3</div>
+                            <div class="texto-nivel">
+                                <h3>CONTROLES DE INGENIERÍA</h3>
+                                <p>Modificar la instalación. Ej: barreras, ventilación, aislamiento acústico.</p>
+                            </div>
+                        </div>
+                        <div class="nivel-control nivel-4">
+                            <div class="numero-nivel">4</div>
+                            <div class="texto-nivel">
+                                <h3>CONTROLES ADMINISTRATIVOS</h3>
+                                <p>Reglas, capacitación, rotación de turnos, señalización, permisos de trabajo.</p>
+                            </div>
+                        </div>
+                        <div class="nivel-control nivel-5">
+                            <div class="numero-nivel">5</div>
+                            <div class="texto-nivel">
+                                <h3>EQUIPOS DE PROTECCIÓN</h3>
+                                <p>Última barrera: cascos, guantes, gafas, ropa especial. Nunca es la primera opción.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 🆕 ESTRUCTURA: SEÑALIZACIÓN INDUSTRIAL -->
+                <div class="bloque-senalizacion">
+                    <h2>Señalización Industrial: Código de Colores</h2>
+                    <div class="grid-senales">
+                        <div class="senal roja">
+                            <span class="circulo-color"></span>
+                            <h3>ROJO</h3>
+                            <p>Parada, prohibición, equipos de lucha contra incendios, peligro extremo.</p>
+                        </div>
+                        <div class="senal naranja">
+                            <span class="circulo-color"></span>
+                            <h3>NARANJA / AMARILLO</h3>
+                            <p>Advertencia, precaución, riesgo de accidente, condiciones peligrosas.</p>
+                        </div>
+                        <div class="senal verde">
+                            <span class="circulo-color"></span>
+                            <h3>VERDE</h3>
+                            <p>Seguridad, situación segura, salidas de emergencia, primeros auxilios.</p>
+                        </div>
+                        <div class="senal azul">
+                            <span class="circulo-color"></span>
+                            <h3>AZUL</h3>
+                            <p>Información, obligación, uso obligatorio de equipo de protección.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 📊 GRÁFICOS -->
+                <article class="graficos-circulo">
+                    <h1>Causas principales de incidentes industriales</h1>
+                    <div class="contenedor-circulos">
+                        <div class="circulo-item">
+                            <canvas id="seg1"></canvas>
+                            <p>Fallas humanas<br><strong>45%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="seg2"></canvas>
+                            <p>Fallos técnicos<br><strong>25%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="seg3"></canvas>
+                            <p>Desorganización<br><strong>20%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="seg4"></canvas>
+                            <p>Externas<br><strong>10%</strong></p>
+                        </div>
+                    </div>
+                </article>
+ 			</main>
+
+            <aside class="complementario" role="complementary">
+                <h2>Gestión de Emergencias</h2>
+                <ul>
+                    <li>🚑 Plan de evacuación y rutas libres.</li>
+                    <li>🧯 Sistemas contra incendios activos.</li>
+                    <li>📢 Protocolos de alarma y comunicación.</li>
+                    <li>💨 Contención de derrames o fugas.</li>
+                    <li>👥 Brigadas de emergencia capacitadas.</li>
+                    <li>📋 Simulacros periódicos obligatorios.</li>
+                </ul>
+
+                <h2>Normativas y Estándares</h2>
+                <ul>
+                    <li><strong>Normas Oficiales Mexicanas (NOM):</strong> Regulan seguridad en el país.</li>
+                    <li><strong>ISO 45001:</strong> Sistema de Gestión de Seguridad y Salud en el Trabajo.</li>
+                    <li><strong>NFPA:</strong> Normas internacionales de protección contra incendios.</li>
+                    <li><strong>SEGURIDAD PROACTIVA:</strong> Buscar peligros antes de que ocurran.</li>
+                </ul>
+
+                <div class="dato-destacado">
+                    <h3>Filosofía Clave</h3>
+                    <p><strong>El accidente se puede prevenir siempre.</strong> Cualquier incidente es consecuencia de una falla en el sistema de seguridad, no del azar.</p>
+                </div>
+            </aside>
+     </div>
+ 	</div> 
+
+    <section class="conclusion" id="conclusion">
+     <h2>Conclusión</h2>
+        <p>La seguridad industrial no es un gasto, es una inversión estratégica que protege lo más valioso: las personas, la producción y la reputación de la empresa. Un sistema de seguridad maduro no solo cumple con la ley, sino que mejora la eficiencia, reduce paradas y crea una cultura de respeto y responsabilidad. En la industria moderna, seguridad y productividad van siempre de la mano.</p>
+    </section>
+
+<section class="suscripcion">
+    <div class="contenedor">
+        <h2>Mantente Informado</h2>
+        <form action="#">
+            <input type="text" name="nombre" placeholder="Ingresa tu nombre..." required>
+            <input type="email" name="email" placeholder="Ingresa tu correo..." required>
+            <input type="submit" name="valor" value="Registrate">
+        </form>
+    </div>
+</section>
+
+<footer class="piedepagina" role="contentinfo">
+    <div class="contenedor">
+        <small>© 2026 Proyecto Educativo: Fábricas Industriales | Seguridad Industrial</small>
+        <nav>
+            <ul>
+                <li><a href="#">Politicas del sitio</a></li>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Contactanos</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<script>
+const configSeguridadGeneral = {
+  type: 'doughnut',
+  data: { datasets: [{ backgroundColor: ['#dc2626', '#ea580c', '#f59e0b', '#fbbf24'], borderWidth:0, borderRadius:5 }]},
+  options: { cutout:'65%', responsive:true, plugins:{legend:{display:false}}, animation:{duration:1800}}
+};
+new Chart(document.getElementById('seg1'), { ...configSeguridadGeneral, data:{datasets:[{...configSeguridadGeneral.data.datasets[0], data:[45,55]}]} });
+new Chart(document.getElementById('seg2'), { ...configSeguridadGeneral, data:{datasets:[{...configSeguridadGeneral.data.datasets[0], data:[25,75]}]} });
+new Chart(document.getElementById('seg3'), { ...configSeguridadGeneral, data:{datasets:[{...configSeguridadGeneral.data.datasets[0], data:[20,80]}]} });
+new Chart(document.getElementById('seg4'), { ...configSeguridadGeneral, data:{datasets:[{...configSeguridadGeneral.data.datasets[0], data:[10,90]}]} });
+</script>
+
+</body>
+</html>

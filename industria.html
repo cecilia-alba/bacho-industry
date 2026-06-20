@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tipos de Industria | Fábricas Industriales</title>
+    <link rel="stylesheet" href="estilo.css">
+    <!-- Librería para los gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+</head>
+<body class="pagina-interna pagina-industria">
+ <header class="encabezado" role="banner">
+  <div class="contenedor">
+    <a href="index.html" class="logo">
+      <img src="imagen/titulo.jpg" alt="logotipo del proyecto">
+    </a>
+    <nav role ="navigation">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="https://concepto.de/empresa-industrial/">¿Qué es una fábrica industrial?</a></li>
+        <li><a href="tecnologia-actual.html">Tecnología actual</a></li>
+                <li><a href="https://triunfaemprendiendo.com/como-influye-la-industria-en-la-economia/?expand_article=1">Impacto económico</a></li>
+      </ul>
+    </nav>
+  </div>
+ </header>
+
+  <div class="bloque-contenido">
+    <div class="contenedor">
+      <main class="articulos" role="main">
+        <h2>Tipos de Industria y Clasificación</h2>
+        <article>
+          <img src="imagen/causa.png" alt="Sector industrial" width="150">
+          <h1>¿Qué es la industria y cómo se clasifica?</h1>
+          <p>La industria es el conjunto de procesos y actividades que tienen como finalidad transformar las materias primas en productos elaborados, de forma masiva. Existen diferentes tipos de industrias, las cuales se clasifican según el objeto de producción, el tamaño de la empresa, su ubicación y el tipo de proceso que utilizan. Es uno de los sectores más importantes de la economía, ya que genera empleo, riqueza y bienes necesarios para la sociedad.</p>
+                    <p>Desde pequeñas fábricas locales hasta grandes complejos multinacionales, cada tipo de industria cumple una función específica en la cadena de producción. A continuación, te explicamos las clasificaciones principales.</p>
+        </article>
+
+        <article>
+          <img src="imagen/problema.jpg" alt="Industria pesada y ligera" width="150">
+          <h1>Clasificación según su producción</h1>
+          <p>Esta es la forma más común de dividirlas, y se basa en qué tipo de bienes fabrican:</p>
+                    <ul>
+                        <li><strong>Industria Pesada:</strong> Se encarga de transformar materias primas en productos semielaborados o maquinaria. Requiere grandes instalaciones, mucha energía y maquinaria compleja. Ejemplos: siderurgia, metalurgia, industria química básica, construcción naval.</li>
+                        <li><strong>Industria Ligera o de Consumo:</strong> Fabrican productos listos para el uso directo por parte de las personas. Son más flexibles, requieren menos inversión y suelen estar más cerca de los centros de consumo. Ejemplos: textil, calzado, alimentación, muebles, electrónica.</li>
+                        <li><strong>Industria de Bienes de Equipo:</strong> Fabrican maquinaria, herramientas y equipos que sirven para que otras industrias o sectores produzcan sus propios bienes. Ejemplos: maquinaria agrícola, equipos informáticos, material de transporte.</li>
+                    </ul>
+        </article>
+
+                <article>
+                    <h1>Otras clasificaciones importantes</h1>
+                    <p>También se pueden dividir según otros criterios:</p>
+                    <p><strong>✅ Según el tamaño:</strong> Pequeña industria (menos de 50 empleados), Mediana industria (entre 50 y 250 empleados) y Gran industria (más de 250 empleados, grandes capitales).</p>
+                    <p><strong>✅ Según la materia prima:</strong> Extractivas (obtienen recursos de la naturaleza: minas, petróleo) y Transformadoras (cambian la forma de la materia prima).</p>
+                    <p><strong>✅ Según tecnología:</strong> De alta tecnología (aeroespacial, farmacéutica), tecnología media (automoción) y baja tecnología (cerveza, madera).</p>
+                </article>
+
+                <!-- 📊 GRÁFICOS DE DISTRIBUCIÓN SECTORIAL 📊 -->
+                <article class="graficos-circulo">
+                    <h1>Distribución del sector industrial mundial</h1>
+                    <div class="contenedor-circulos">
+                        <div class="circulo-item">
+                            <canvas id="ind1"></canvas>
+                            <p>Industria Ligera<br><strong>45%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="ind2"></canvas>
+                            <p>Industria Pesada<br><strong>35%</strong></p>
+                        </div>
+                        <div class="circulo-item">
+                            <canvas id="ind3"></canvas>
+                            <p>Bienes de Equipo<br><strong>20%</strong></p>
+                        </div>
+                    </div>
+                </article>
+
+      </main>
+
+            <aside class="complementario" role="complementary">
+                <h2>Características Clave</h2>
+                <ul>
+                    <li>🏭 Transformación de recursos en productos útiles.</li>
+                    <li>⚙️ Uso de maquinaria y tecnología avanzada.</li>
+                    <li>🔗 Forma parte del sector secundario de la economía.</li>
+                    <li>🌍 Genera gran impacto económico y social.</li>
+                    <li>💡 Impulsa la innovación y el desarrollo.</li>
+                </ul>
+
+                <h2>Ejemplos por sector</h2>
+                <ul>
+                    <li><strong>Metalúrgica:</strong> Acero, hierro, metales.</li>
+                    <li><strong>Química:</strong> Plásticos, pinturas, fertilizantes.</li>
+                    <li><strong>Alimentaria:</strong> Enlatados, bebidas, harinas.</li>
+                    <li><strong>Textil:</strong> Ropa, telas, fibras sintéticas.</li>
+                    <li><strong>Automotriz:</strong> Vehículos, motores, repuestos.</li>
+                    <li><strong>Electrónica:</strong> Chips, computadoras, electrodomésticos.</li>
+                </ul>
+
+                <h2>Dato importante</h2>
+                <p style="text-align:center; font-size:15px; margin-top:10px;">
+                    El desarrollo industrial de un país <br>
+                    es un indicador directo de su <br>
+                    <strong style="font-size:22px; color:#f39c12;">nivel de desarrollo</strong>
+                </p>
+            </aside>
+     </div>
+  </div> 
+
+    <section class="conclusion" id="conclusion">
+     <h2>Conclusión</h2>
+        <p>Conocer los tipos de industria es fundamental para entender cómo funciona la economía global. Cada tipo cumple una función específica: desde extraer los recursos hasta poner el producto final en nuestras manos. La industria no solo crea bienes, sino que es el motor que impulsa el progreso, la tecnología y el empleo en las sociedades modernas. Su clasificación nos ayuda a entender mejor sus necesidades, sus impactos y su importancia estratégica.</p>
+    </section>
+
+<section class="suscripcion">
+    <div class="contenedor">
+        <h2>Mantente Informado</h2>
+        <form action="#">
+            <input type="text" name="nombre" placeholder="Ingresa tu nombre..." required>
+            <input type="email" name="email" placeholder="Ingresa tu correo..." required>
+            <input type="submit" name="valor" value="Registrate">
+        </form>
+    </div>
+</section>
+
+<footer class="piedepagina" role="contentinfo">
+    <div class="contenedor">
+        <small>© 2026 Proyecto Educativo: Fábricas Industriales | Tipos de Industria</small>
+        <nav>
+            <ul>
+                <li><a href="#">Politicas del sitio</a></li>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Contactanos</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<!-- 🚀 SCRIPT PARA LOS GRÁFICOS -->
+<script>
+const configIndustria = {
+  type: 'doughnut',
+  data: {
+    datasets: [{
+      backgroundColor: ['#2c3e50', '#e67e22', '#34495e'], // Acero, Naranja, Gris
+      borderWidth: 0,
+      borderRadius: 5
+    }]
+  },
+  options: {
+    cutout: '65%',
+    responsive: true,
+    plugins: { legend: { display: false }},
+    animation: { animateRotate: true, duration: 1800 }
+  }
+};
+
+// Gráfico 1: Industria Ligera
+new Chart(document.getElementById('ind1'), {
+  ...configIndustria,
+  data: { datasets: [{ ...configIndustria.data.datasets[0], data: [45, 55] }] }
+});
+// Gráfico 2: Industria Pesada
+new Chart(document.getElementById('ind2'), {
+  ...configIndustria,
+  data: { datasets: [{ ...configIndustria.data.datasets[0], data: [35, 65] }] }
+});
+// Gráfico 3: Bienes de Equipo
+new Chart(document.getElementById('ind3'), {
+  ...configIndustria,
+  data: { datasets: [{ ...configIndustria.data.datasets[0], data: [20, 80] }] }
+});
+</script>
+
+</body>
+</html>
